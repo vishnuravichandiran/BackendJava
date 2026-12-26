@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JARVIS Voice</string>
+    <string name="title_activity_main">JARVIS Voice</string>
+    <string name="package_name">com.ollama.jarvisassistant</string>
+    <string name="custom_url_scheme">com.ollama.jarvisassistant</string>
+</resources>
